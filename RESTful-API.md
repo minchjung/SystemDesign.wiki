@@ -9,7 +9,7 @@ The **clients** send **request** **first** and the **Server** **responds** with 
 Every **request** **and** **response** consume the `bandwidth`.  
 By that, it costs business money and adds more load on the server    
 
-What if the client keeps pulling the data from sever, which doesnt yet to update or has nothing available?  
+What if the client keeps pulling the data from sever, which doesnt yet to update or has nothing available, too?  
 
 Thing is here that the client dont know this, and keeps sending the request over and over!   
 ## HTTP Push Mechanism
