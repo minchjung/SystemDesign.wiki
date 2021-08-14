@@ -1,6 +1,6 @@
 ## Web Architecture 
-🟢 Client-Server   
-🟢 Peer to Peer  
+🅰️ Client-Server   
+🅱️ Peer to Peer  
 
 ### Client 
 🟢 User Interface     
