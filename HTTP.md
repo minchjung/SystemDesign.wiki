@@ -1,27 +1,68 @@
+# HTTP PULL & PUSH
+## HTTP PULL  
+🟢 **Typical HTTP communication**       
+　🏁 Multiple requests till that gets the response        
+　🍂 Bandwidth consumption   
+　🍂 Business costs    
 
-## HTTP_Push by Tech  
-🟢 WebSocket  
+🔴 TTL : Time To Live   대조⚛️Persistent connection   
+　🎈 every request on HTTP-PULL has it    
+　🎈 30~ 60s (Typical Time dur)       
+　🎈 After TTL, Browser kill the connections (client - server)   
+
+🟢 **Tech**- **Polling**     
+　🏁 Dynamic tech of requesting on regular interval      
+　🅰️ by **human** **interval** (Click!)         
+　🅱️ by **AJAX** **interval**      
+　　👉 **AJAX**       
+　　　🏁 Asynchronous Javascript and XML         
+　　　🎈 Adding the asynchronous behavior to the web   page      
+
+## HTTP PUSH     
+🟢 **Single** **request**  **on** **a** **response**         
+　🎈 Push response when event happens on server         
+　🎈 Known as Callback      
+　🍒 Save Business costs     
+　📢 Notification alert  
+
+🔴 **Persistent** **connection**  대조⚛️TTL      
+　🎈 Typical communication based on HTTP-PUSH  
+　🎈 Open further single communication  
+　🔅 Heartbeat Interceptors    
+　　🎈 Send the blank request to prevent killing the connection   
+　🍂 Very!! Resource Intensive    
+　📢 Brower based Game   
+
+🟢 **Tech**   
+　📢 Ajax Long polling    
+　📢 HTML5 Event Source  
+　📢 Web Sockets  
+　📢 Message Queues    
+　📢 Streaming     
+
+## HTTP PUSH by Tech  
+🟢 **WebSocket**  
 　🏁 Open connection ALAP   
-　🎈 persisten bi-Directional  
-　🎈 low latency   
-　🍂 works on TCP not on HTTP   
+　🎈 Persisten bi-Directional  
+　🎈 Low latency   
+　🍂 Works on TCP not on HTTP   
 　　　=> server, clients both support Web Sockets    
 　📢 message chat, live streaming, browser-based game   
 
-🟢 AJAX - Long polling     
-　🏁 longer than polling   
-　🍒 smaller request  
-　🍒 reduce bandwidth consumption    
+🟢 **AJAX** - **Long** **polling**     
+　🏁 Longer than polling   
+　🍒 Smaller request  
+　🍒 Reduce bandwidth consumption    
 　📢 When it needs long term of the data fetch  
 
-🟢 SSE  
+🟢 **SSE**  
 　🏁 Server-Sent-Event    
 　🎈  One-direction  
 　🍒 무의미한 응답요청등 미연방지   
 　🍂 Server needs **HTML5 Event-Source API Tech**   
 　📢 real time Notification, displaying Stock
 
-🟢 Streaming over HTTP   
+🟢 **Streaming** **over** **HTTP**   
 　🏁 for needs of streaming large data  
 　🎈 Download the chunks to play ahead   
 　🎈 needs agree with both client and server    
@@ -37,6 +78,28 @@
 　🎈 etc   
 
 ## Server vs Client-side rendering  
-　🍒 Server => static 
-　🍒 Client => dynamic change web 
-　🎈 modern web based on AJAX    
+　🍒 Server => static    
+　🍒 Client => dynamic change web   
+　🎈 modern web based on AJAX       
+
+### REVIEW of REST API  
+🟢 Representation State Transfer   
+
+🟢 It is **Interface**      
+
+🟢 Clients <-> Backend Endpoints    
+　🎈 Backkend **Endpoints** : **URL** of a service    
+
+🟢 Decoupling clients and backend      
+　🎈 No worry of types of clients     
+　🎈 hit the endpoints !!    
+　🎈 any clients use the resources  
+　📢 Generally resources = **JSON** (*modern*)     
+　🍒 Backend simple works just to provide the endpoiint   
+　🍒 Multiple clients  
+
+🟢 **Gateway**     
+　🎈 **Encapsulates** the business logic  
+　🎈 Handle all requests ahead   
+　　📢 authorization, authentication, sanitizing data
+
