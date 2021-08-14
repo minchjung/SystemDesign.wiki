@@ -4,7 +4,7 @@
 　🍂 Bandwidth consumption   
 　🍂 Business costs    
 
-🔴 **TTL** : **Time** **To** **Live**   대조⚛️Persistent connection   
+🔴 **TTL** : **Time** **To** **Live**   ⚛️Persistent connection   
 　🎈 every request on HTTP-PULL has it    
 　🎈 30~ 60s (Typical Time dur)       
 　🎈 After TTL, Browser kill the connections (client - server)   
@@ -24,7 +24,7 @@
 　🍒 Save Business costs     
 　📢 Notification alert  
 
-🔴 **Persistent** **connection**  대조⚛️TTL      
+🔴 **Persistent** **connection**  ⚛️TTL      
 　🎈 Typical communication based on HTTP-PUSH  
 　🎈 Open further single communication  
 　🔅 Heartbeat Interceptors    
