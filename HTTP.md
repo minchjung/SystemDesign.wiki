@@ -14,7 +14,7 @@
 　🅰️ by **human** **interval** (Click!)         
 　🅱️ by **AJAX** **interval**      
 　　👉 **AJAX**       
-　　　🏁 Asynchronous Javascript and XML         
+　　　- Asynchronous Javascript and XML         
 　　　- Adding the asynchronous behavior to the web   page      
 
 ## HTTP PUSH     
