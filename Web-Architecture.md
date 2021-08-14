@@ -8,7 +8,7 @@
 　🎈 Many of libraries based on JS      
 　📢 Ract, Vue, Angular,JQuery    
 
-### Types of Clienta 
+### Types of Client
 🟢 Thin Client   
 　🎈 No business logic   
 　🎈 every action needs to send the request    
