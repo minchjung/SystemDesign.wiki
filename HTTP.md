@@ -4,7 +4,7 @@
 　🍂 Bandwidth consumption   
 　🍂 Business costs    
 
-🔴 **TTL** : **Time** **To** **Live**   ⚛️Persistent connection   
+🔴 **TTL** : **Time** **To** **Live**   대조⚛️Persistent connection   
 　🎈 every request on HTTP-PULL has it    
 　🎈 30~ 60s (Typical Time dur)       
 　🎈 After TTL, Browser kill the connections (client - server)   
@@ -15,7 +15,7 @@
 　🅱️ by **AJAX** **interval**      
 　　👉 **AJAX**       
 　　　🏁 Asynchronous Javascript and XML         
-　　　🎈 Adding the asynchronous behavior to the web   page      
+　　　- Adding the asynchronous behavior to the web   page      
 
 ## HTTP PUSH     
 🟢 **Single** **request**  **on** **a** **response**         
@@ -24,11 +24,11 @@
 　🍒 Save Business costs     
 　📢 Notification alert  
 
-🔴 **Persistent** **connection**  ⚛️TTL      
+🔴 **Persistent** **connection**  대조⚛️TTL      
 　🎈 Typical communication based on HTTP-PUSH  
 　🎈 Open further single communication  
 　🔅 Heartbeat Interceptors    
-　　🎈 Send the blank request to prevent killing the connection   
+　　- Send the blank request to prevent killing the connection   
 　🍂 Very!! Resource Intensive    
 　📢 Brower based Game   
 
