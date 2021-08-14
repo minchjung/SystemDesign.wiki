@@ -1,4 +1,3 @@
-# HTTP PULL & PUSH
 ## HTTP PULL  
 🟢 **Typical HTTP communication**       
 　🏁 Multiple requests till that gets the response        
