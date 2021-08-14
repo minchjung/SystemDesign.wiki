@@ -18,7 +18,7 @@
 　📢 two-tire *like*    
 
 ### Server  
-🟢 What is a web server? 
+🟢 What is a web server?   
 　🎈 Receive the request  
 　🎈 Provide the response  
 　🎈 UI (*modern application*)  
