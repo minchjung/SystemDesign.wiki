@@ -83,12 +83,9 @@
 
 ### REVIEW of REST API  
 🟢 Representation State Transfer   
-
 🟢 It is **Interface**      
-
 🟢 Clients <-> Backend Endpoints    
 　🎈 Backkend **Endpoints** : **URL** of a service    
-
 🟢 Decoupling clients and backend      
 　🎈 No worry of types of clients     
 　🎈 hit the endpoints !!    
@@ -96,7 +93,6 @@
 　📢 Generally resources = **JSON** (*modern*)     
 　🍒 Backend simple works just to provide the endpoiint   
 　🍒 Multiple clients  
-
 🟢 **Gateway**     
 　🎈 **Encapsulates** the business logic  
 　🎈 Handle all requests ahead   
