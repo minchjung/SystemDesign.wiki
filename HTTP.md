@@ -97,4 +97,6 @@
 🟢 **Gateway**      
 　🎈 **Encapsulates** the business logic        
 　🎈 Handle all requests ahead  
-　📢authorization, authentication, sanitizing data   
+　📢authorization, authentication, sanitizing data     
+## #️⃣ Symbol
+　🏁 대표 or 정의 　⏯️ 순서 or 방향 　🍒장점 🍂단점 　📢 예제 　🎈 열거
