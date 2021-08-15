@@ -1,3 +1,5 @@
+
+　:_onion_head_announce:   
 ## HTTP PULL  
 🟢 **Typical HTTP communication**       
 　🏁 Multiple requests till that gets the response        
@@ -93,9 +95,8 @@
 　📢 Generally resources = **JSON** (*modern*)     
 　🍒 Backend simple works just to provide the endpoiint   
 　🍒 Multiple clients  
-🟢 **Gateway**     
-　🎈 **Encapsulates** the business logic  
-　🎈 Handle all requests ahead   　　
-　📢authorization, authentication, sanitizing data  
-
-　:_onion_head_announce:   　
+🟢 **Gateway**      
+　🎈 **Encapsulates** the business logic    
+　🎈 Handle all requests ahead   　  　
+　📢authorization, authentication, sanitizing data    
+　
