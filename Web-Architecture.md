@@ -51,4 +51,5 @@
 　🎈 Handle all requests ahead   
 　　📢 authorization, authentication, sanitizing data
 
-<img src="https://emoji-maker.com/emoji_detail?f=20210815070740436162"/>
+#️⃣ Symbol
+　🏁 대표 or 정의 　⏯️ 순서 or 방향 　🍒장점 🍂단점 　📢 예제 　🎈 열거
