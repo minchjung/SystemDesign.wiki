@@ -55,7 +55,7 @@
 🟢 **Reverse Proxy**  
 　🏁 **DNS**  
 　🎈 **Server** _like_   
-　⏯️ _**Client**_ `Dest` : `DNS-IP` => _**DNS**_ `Dest` : `RP-IP`  => _**RP**_ `Dest` : `Server-IP` =>  _**Server**_   
+　⏯️ _**Client**_ `Dest` : `DNS-IP` => _**DNS**_ `Dest` : `RP-IP`  => _**Client**_ `Dest` : `RP-IP` => _**RP**_ `Dest` : `Server-IP` =>  _**Server**_   
 　🍒 Scalability  , Security  
 
 ## 6️⃣ 스케줄링 알고리즘 
