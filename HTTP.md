@@ -96,4 +96,4 @@
 🟢 **Gateway**     
 　🎈 **Encapsulates** the business logic  
 　🎈 Handle all requests ahead   
-　　:_onion_head_announce: authorization, authentication, sanitizing data  
+　:_onion_head_announce:   　authorization, authentication, sanitizing data  
