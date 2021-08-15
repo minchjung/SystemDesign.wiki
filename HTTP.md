@@ -1,6 +1,8 @@
 
-　:_onion_head_announce:   
 ## HTTP PULL  
+
+　:_onion_head_announce:    
+
 🟢 **Typical HTTP communication**       
 　🏁 Multiple requests till that gets the response        
 　🍂 Bandwidth consumption   
