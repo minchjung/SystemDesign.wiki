@@ -95,7 +95,6 @@
 　🍒 Backend simple works just to provide the endpoiint   
 　🍒 Multiple clients  
 🟢 **Gateway**      
-　🎈 **Encapsulates** the business logic      
-　🎈 Handle all requests ahead     　  　
-　📢authorization, authentication, sanitizing data    
-　
+　🎈 **Encapsulates** the business logic        
+　🎈 Handle all requests ahead  
+　📢authorization, authentication, sanitizing data   
