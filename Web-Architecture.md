@@ -12,10 +12,10 @@
 🟢 Thin Client   
 　🎈 No business logic   
 　🎈 every action needs to send the request    
-　📢 three-tire *like*   
+　📢 three-tier *like*   
 🟢 Thick Client   
 　🎈 Some business logic     
-　📢 two-tire *like*    
+　📢 two-tier *like*    
 
 ### Server  
 🟢 What is a web server?   
