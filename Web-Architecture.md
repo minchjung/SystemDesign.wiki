@@ -6,7 +6,7 @@
 🟢 User Interface     
 🟢 Tech for client UI     
 　🎈 Many of libraries based on JS      
-　📢 Ract, Vue, Angular,JQuery    
+　📢 React, Vue, Angular,JQuery    
 
 ### Types of Client
 🟢 Thin Client   
