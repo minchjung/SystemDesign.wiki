@@ -82,7 +82,7 @@
 　🍒 Client => dynamic change web   
 　🎈 modern web based on AJAX       
 
-### REVIEW of REST API  
+## REVIEW of REST API  
 🏁 Representation State Transfer   
 🏁 HTTP 사용되는 모든 자원을 URI로 표현하고,   
 　　HTTP Method를 통해 요청과 응답을 정의하는 방식  
