@@ -51,8 +51,8 @@
 　🎈 **Encapsulates** the business logic        
 　🎈 Handle all requests ahead  
 　📢authorization, authentication, sanitizing data     
-### 5 Basic REST API Design Guidelines 
-　[ 🔗 ](https://blog.restcase.com/5-basic-rest-api-design-guidelines/)
+### REST API Design Guidelines 
+　[  5 Bsic REST API Design Guidelines 🔗 ](https://blog.restcase.com/5-basic-rest-api-design-guidelines/)
 ## #️⃣ Symbol
 　🏁 대표 or 정의 　⏯️ 순서 or 방향 　🍒장점 🍂단점 　📢 예제 　🎈 열거
   ⚛️ 대조
