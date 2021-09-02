@@ -34,22 +34,23 @@
 🟢 Must hit API-Endpoints      
 
 ### REST API  
-🟢 Representation State Transfer   
-🟢 It is **Interface**      
-
+🏁 Representation State Transfer   
+🏁 HTTP 사용되는 모든 자원을 URI로 표현하고,   
+　　HTTP Method를 통해 요청과 응답을 정의하는 방식  
+🟢 It is the **Interface**      
 🟢 Clients <-> Backend Endpoints    
-　🎈 Backkend Endpoints : URL of a service    
+　🎈 Backkend **Endpoints** : **URL** of a service    
 🟢 Decoupling clients and backend      
-　🎈 No worry of types of clients   
-　🎈 hit the endpoints !!   
+　🎈 No worry of types of clients     
+　🎈 hit the endpoints !!    
 　🎈 any clients use the resources  
-　📢 Generally resources = JSON (*modern*)  
+　📢 Generally resources = **JSON** (*modern*)     
 　🍒 Backend simple works just to provide the endpoiint   
 　🍒 Multiple clients  
-🟢 like **gateway**     
-　🎈 Encapsulates the business logic  
-　🎈 Handle all requests ahead   
-　　📢 authorization, authentication, sanitizing data
-
+🟢 **Gateway**      
+　🎈 **Encapsulates** the business logic        
+　🎈 Handle all requests ahead  
+　📢authorization, authentication, sanitizing data     
 ## #️⃣ Symbol
 　🏁 대표 or 정의 　⏯️ 순서 or 방향 　🍒장점 🍂단점 　📢 예제 　🎈 열거
+  ⚛️ 대조
