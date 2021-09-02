@@ -52,8 +52,8 @@
 　🎈 Handle all requests ahead  
 　📢authorization, authentication, sanitizing data     
 ### REST API Design Guidelines 
-　5 Bsic REST API Design Guidelines [ 🔗 ](https://blog.restcase.com/5-basic-rest-api-design-guidelines/)  
-　Google API Guidelines [ 🔗 ](https://cloud.google.com/apis/design)
+　[ 🔗 ](https://blog.restcase.com/5-basic-rest-api-design-guidelines/) 5 Bsic REST API Design Guidelines    
+　[ 🔗 ](https://cloud.google.com/apis/design) Google API Guidelines  
 ## #️⃣ Symbol
 　🏁 대표 or 정의 　⏯️ 순서 or 방향 　🍒장점 🍂단점 　📢 예제 　🎈 열거
   ⚛️ 대조
