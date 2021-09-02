@@ -1,4 +1,4 @@
-## Web Architecture 
+### Web Architecture 
 🅰️Client-Server   
 🅱️ Peer to Peer  
 
