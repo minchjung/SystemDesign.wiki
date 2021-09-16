@@ -24,5 +24,26 @@
  :black_circle: One reducer on one state !!   
  :black_circle: One reducer has multiple action types     
  :black_circle: which also means many different ways to create a new state   
-   
- 
+ ### Store  
+ :black_circle: A single store Object of redux (Only one!!)  
+```js
+const store = createStore(reducer, []);
+```  
+ :black_circle: Two-parameters   
+ :black_circle: reducer, initial state   
+ :black_circle: store dispatch (send) action  
+```js
+store.dispatch(action object);
+store.dispatch({type : 'ACTION_TO_DO', payload : some data object})
+```
+ :black_circle: to get the state from the store  
+```js
+store.getState();
+```  
+:black_circle: Listening for updates the state  
+```js
+Listening-function that contains inner-callback as subscribe()
+
+const unsubscribe = store.subscribe( callback to do)
+unsubscribe()
+```
