@@ -4,6 +4,9 @@
 ### Reduce to a single store (single tone)
  :apple: Reducer and Flux   
  :apple: Redux !! 
+```js 
+View -> Action -> Reducer -> Store -> View
+```
 ### Action(s)  
  :black_circle: JavaScript Object   
  :black_circle: type : 'String'  
@@ -42,8 +45,22 @@ store.getState();
 ```  
 :black_circle: Listening for updates the state  
 ```js
-Listening-function that contains inner-callback as subscribe()
+//Listening-function that contains inner-callback as subscribe()
 
 const unsubscribe = store.subscribe( callback to do)
 unsubscribe()
 ```
+### Setting 
+:black_circle:    
+:black_circle:   
+:black_circle:  
+:black_circle:  
+:black_circle:  
+:black_circle:  
+:black_circle:  
+:black_circle:  
+:black_circle:  
+:black_circle:  
+:black_circle:  
+:black_circle:  
+:black_circle:  
