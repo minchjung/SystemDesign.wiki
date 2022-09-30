@@ -50,17 +50,3 @@ store.getState();
 const unsubscribe = store.subscribe( callback to do)
 unsubscribe()
 ```
-### Setting 
-:black_circle:    
-:black_circle:   
-:black_circle:  
-:black_circle:  
-:black_circle:  
-:black_circle:  
-:black_circle:  
-:black_circle:  
-:black_circle:  
-:black_circle:  
-:black_circle:  
-:black_circle:  
-:black_circle:  
