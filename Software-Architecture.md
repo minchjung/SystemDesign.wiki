@@ -6,7 +6,7 @@ ex PC Games, MS Office,
 　🎈 Client : UI and business logic   
 　🎈 Server : DB  
 ## Three-tier  
-　 🎈 UI, business logic, DB on all physically separted  
+　🎈 UI, business logic, DB on all physically separted  
 　🎈 UI => client by HTML,JS,CSS   
 　🎈 business logic => backend by Apache   
 　🎈 DB => MySQL  
